@@ -1,6 +1,6 @@
 # Graphite Vue
 
-A dark theme family for GNOME Shell, GTK, Codex / ChatGPT Desktop, VS Code and Zed.
+A dark theme family for GNOME Shell, GTK, Codex CLI, Codex / ChatGPT Desktop, VS Code and Zed.
 Vue green marks the cursor, focus and primary actions. Muted blue, amber and coral distinguish types, warnings and deletions.
 
 The name refers to the `#42B883` accent in the [official Vue.js logo](https://github.com/vuejs/art/blob/master/logo.svg). Graphite Vue is an independent theme collection with no affiliation with or endorsement by the Vue.js team. No Vue.js code or artwork is bundled. See the [Vue.js artwork terms](https://github.com/vuejs/art/blob/master/README.md).
@@ -32,11 +32,20 @@ The link above also installs the [Shell stylesheet](gtk/Graphite-Vue/gnome-shell
 
 The stylesheet covers the top bar, Quick Settings, calendar, notifications, overview, search, dash, switcher and on-screen displays. Extensions that style these surfaces can change the result. Select the previous Shell theme or Default to revert.
 
+### Codex CLI
+
+```sh
+mkdir -p "${CODEX_HOME:-$HOME/.codex}/themes"
+ln -sT "$PWD/codex/graphite-vue.tmTheme" "${CODEX_HOME:-$HOME/.codex}/themes/graphite-vue.tmTheme"
+```
+
+Start a new Codex session and choose **graphite-vue** in `/theme`. This TextMate theme controls syntax highlighting. The terminal emulator controls the surrounding terminal colors.
+
 ### Codex / ChatGPT Desktop
 
 Copy the entire line from [the desktop preset](desktop/graphite-vue.txt), including the `codex-theme-v1:` prefix. In a client with **Import theme**, open **Settings → Appearance**, choose the dark variant and paste the line in the import dialog.
 
-Importing applies the preset to the dark slot. Export your current preset first if you want to restore it later. The desktop client uses its built-in **Vitesse Dark** for code blocks. The custom palette controls the window, text, accent and diff colors.
+Importing applies the preset to the dark slot. The stock desktop app does not add a named menu item on import. Export your current preset first if you want to restore it later. The desktop client uses its built-in **Everforest** for code blocks. The custom palette controls the window, text, accent and diff colors.
 
 ### VS Code and Code - OSS
 

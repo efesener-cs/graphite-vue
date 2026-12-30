@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>name</key><string>Graphite Vue</string>
+  <key>settings</key>
+  <array>
+    <dict>
+      <key>settings</key>
+      <dict>
+        <key>background</key><string>#16181D</string>
+        <key>foreground</key><string>#E6E9EE</string>
+        <key>caret</key><string>#42B883</string>
+        <key>selection</key><string>#076344</string>
+        <key>lineHighlight</key><string>#23272F</string>
+        <key>invisibles</key><string>#687381</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key><string>comment</string>
+      <key>scope</key><string>comment, punctuation.definition.comment</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key><string>#98A4B4</string>
+        <key>fontStyle</key><string>italic</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key><string>keyword</string>
+      <key>scope</key><string>keyword, storage, entity.name.tag</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key><string>#42B883</string>
+        <key>fontStyle</key><string>bold</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key><string>keyword.operator</string>
+      <key>scope</key><string>keyword.operator, punctuation</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key><string>#B8C0CC</string>
+        <key>fontStyle</key><string></string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key><string>entity.name.function</string>
+      <key>scope</key><string>entity.name.function, support.function, variable.function</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key><string>#76D6A8</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key><string>entity.name.type</string>
+      <key>scope</key><string>entity.name.type, entity.name.class, support.type, support.class</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key><string>#A4C9E9</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key><string>variable</string>
+      <key>scope</key><string>variable, meta.object-literal.key</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key><string>#E6E9EE</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key><string>string</string>
+      <key>scope</key><string>string, markup.inserted</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key><string>#A6E8C7</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key><string>constant</string>
+      <key>scope</key><string>constant, entity.other.attribute-name, markup.changed</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key><string>#E7C084</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key><string>invalid</string>
+      <key>scope</key><string>invalid, markup.deleted</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key><string>#F38E91</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key><string>markup.heading</string>
+      <key>scope</key><string>markup.heading, markup.bold</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key><string>#76D6A8</string>
+        <key>fontStyle</key><string>bold</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key><string>markup.italic</string>
+      <key>scope</key><string>markup.italic</string>
+      <key>settings</key>
+      <dict>
+        <key>fontStyle</key><string>italic</string>
+      </dict>
+    </dict>
+  </array>
+</dict>
+</plist>
