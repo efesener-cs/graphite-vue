@@ -1,0 +1,127 @@
+/* Graphite Vue for GNOME Shell 51. Keep native layout and hit targets. */
+
+/* Top bar and workspace indicator */
+#panel, #panel:overview {
+  background-color: #16181D;
+  color: #E6E9EE;
+  box-shadow: inset 0 -1px #343B46;
+}
+
+#panel .panel-button, #panel:overview .panel-button { color: #E6E9EE; }
+#panel .panel-button.clock-display .clock { font-family: "DejaVu Sans Mono"; }
+#panel .panel-button#panelActivities .workspace-dot,
+#panel:overview .panel-button#panelActivities .workspace-dot {
+  background-color: #42B883;
+}
+
+#panel .panel-button:hover, #panel .panel-button:focus,
+#panel .panel-button.clock-display:hover .clock,
+#panel .panel-button.clock-display:focus .clock {
+  background-color: #303641;
+  color: #E6E9EE;
+}
+
+#panel .panel-button:checked, #panel .panel-button:active,
+#panel .panel-button.clock-display:checked .clock,
+#panel .panel-button.clock-display:active .clock {
+  background-color: #234639;
+  color: #76D6A8;
+}
+
+/* Menus and quick settings */
+.popup-menu-content, .candidate-popup-content, .quick-settings,
+.modal-dialog, .osd-window, .switcher-list, .workspace-switcher,
+.notification-banner, .search-section-content, #dash .dash-background {
+  background-color: #23272F;
+  border: 1px solid #414954;
+  border-radius: 14px;
+  color: #E6E9EE;
+}
+
+.popup-menu-item:focus, .popup-menu-item:hover, .popup-menu-item:active,
+.popup-menu-item:checked, .switcher-list .item-box:selected,
+.switcher-list .item-box:highlighted, .list-search-result:focus,
+.list-search-result:hover {
+  background-color: #234639;
+  color: #E6E9EE;
+}
+
+.popup-sub-menu, .quick-toggle-menu, .message, .events-button,
+.weather-button, .world-clocks-button {
+  background-color: #16181D;
+  color: #E6E9EE;
+}
+
+.popup-separator-menu-item .popup-separator-menu-item-separator,
+.dash-separator { background-color: #414954; }
+
+.quick-toggle, .quick-toggle-has-menu .quick-toggle-menu-button,
+.quick-settings .icon-button, .toggle-switch {
+  background-color: #343B46;
+  color: #E6E9EE;
+}
+
+.quick-toggle:hover, .quick-toggle-has-menu .quick-toggle-menu-button:hover,
+.quick-settings .icon-button:hover, .message:hover, .events-button:hover,
+.weather-button:hover, .world-clocks-button:hover, .calendar .calendar-day:hover {
+  background-color: #414954;
+  color: #E6E9EE;
+}
+
+.quick-toggle:checked, .quick-toggle-has-menu:checked .quick-toggle-menu-button,
+.quick-toggle-has-menu .quick-toggle-menu-button:checked, .toggle-switch:checked,
+.calendar .calendar-day.calendar-today, .button.default,
+.modal-dialog .modal-dialog-button-box .modal-dialog-button.default {
+  background-color: #42B883;
+  color: #16181D;
+}
+
+.quick-toggle:checked:hover, .toggle-switch:checked:hover,
+.quick-toggle-has-menu:checked .quick-toggle-menu-button:hover,
+.calendar .calendar-day.calendar-today:hover, .button.default:hover {
+  background-color: #76D6A8;
+  color: #16181D;
+}
+
+.quick-toggle:checked .quick-toggle-subtitle, .toggle-switch:checked .handle {
+  color: #16181D;
+}
+
+.slider, .osd-window .level {
+  color: #E6E9EE;
+  -barlevel-background-color: #414954;
+  -barlevel-active-background-color: #42B883;
+  -barlevel-overdrive-color: #F38E91;
+}
+
+/* Overview, search, dash and keyboard navigation */
+#overviewGroup { background-color: #16181D; }
+.search-entry, .run-dialog-entry {
+  background-color: #23272F;
+  color: #E6E9EE;
+  border-color: #687381;
+  selection-background-color: #076344;
+  selected-color: #E6E9EE;
+}
+
+.search-entry:focus, .run-dialog-entry:focus, .workspace-thumbnail-indicator {
+  border-color: #42B883;
+}
+
+.app-grid-running-dot, .page-indicator:checked .page-indicator-icon {
+  background-color: #42B883;
+}
+
+.show-apps:hover .overview-icon, .app-well-app:hover .overview-icon,
+.app-well-app:focus .overview-icon, .show-apps:checked .overview-icon {
+  background-color: #234639;
+}
+
+.calendar .calendar-day:selected, .calendar .calendar-day:focus {
+  box-shadow: inset 0 0 0 2px #42B883;
+}
+
+.calendar .calendar-day.calendar-other-month,
+.popup-inactive-menu-item, .quick-toggle-menu .header .subtitle {
+  color: #B8C0CC;
+}

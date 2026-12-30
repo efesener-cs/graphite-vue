@@ -1,6 +1,6 @@
 # Graphite Vue
 
-A dark theme family for GTK, Codex / ChatGPT Desktop, VS Code and Zed.
+A dark theme family for GNOME Shell, GTK, Codex / ChatGPT Desktop, VS Code and Zed.
 Vue green marks the cursor, focus and primary actions. Muted blue, amber and coral distinguish types, warnings and deletions.
 
 The name refers to the `#42B883` accent in the [official Vue.js logo](https://github.com/vuejs/art/blob/master/logo.svg). Graphite Vue is an independent theme collection with no affiliation with or endorsement by the Vue.js team. No Vue.js code or artwork is bundled. See the [Vue.js artwork terms](https://github.com/vuejs/art/blob/master/README.md).
@@ -15,7 +15,7 @@ The name refers to the `#42B883` accent in the [official Vue.js logo](https://gi
 
 Run the commands you need from the repository root. The links follow updates to this checkout. Keep the checkout in place while using them. Each command leaves existing destinations alone.
 
-### GTK 3 and 4
+### GTK 3, GTK 4 and GNOME Shell
 
 ```sh
 mkdir -p ~/.local/share/themes
@@ -25,6 +25,12 @@ ln -sT "$PWD/gtk/Graphite-Vue" ~/.local/share/themes/Graphite-Vue
 Select **Graphite-Vue** in your GTK theme picker. To preview GTK 4 in a single process, run `GTK_THEME=Graphite-Vue gtk4-builder-tool preview --id=preview gtk/preview.ui`.
 
 The styles extend GTK's bundled dark resources. Applications with custom styles, including libadwaita apps, may override them. Existing user CSS in `~/.config/gtk-4.0/gtk.css` can also take precedence.
+
+#### GNOME Shell 51
+
+The link above also installs the [Shell stylesheet](gtk/Graphite-Vue/gnome-shell/gnome-shell.css). Enable **User Themes** in Extensions, then select **Graphite-Vue** under **Appearance → Shell** in GNOME Tweaks. GTK and Shell selections are independent.
+
+The stylesheet covers the top bar, Quick Settings, calendar, notifications, overview, search, dash, switcher and on-screen displays. Extensions that style these surfaces can change the result. Select the previous Shell theme or Default to revert.
 
 ### Codex / ChatGPT Desktop
 
