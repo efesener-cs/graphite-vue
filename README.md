@@ -47,6 +47,8 @@ Copy the entire line from [the desktop preset](desktop/graphite-vue.txt), includ
 
 Importing applies the preset to the dark slot. The stock desktop app does not add a named menu item on import. Export your current preset first if you want to restore it later. The desktop client uses its built-in **Everforest** for code blocks. The custom palette controls the window, text, accent and diff colors.
 
+The [optional Linux customization](desktop/linux/) adds a named picker entry and styles outgoing messages in a local copy of the app.
+
 ### VS Code and Code - OSS
 
 In the Extensions view, run **Developer: Install Extension from Location...** from the command palette and choose the [vscode](vscode) folder. Alternatively, link it into your editor's extensions directory.

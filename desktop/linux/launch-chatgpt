@@ -1,0 +1,7 @@
+#!/bin/sh
+base="$HOME/.local/share/graphite-vue"
+if stat -c '%s:%Y:%i' /usr/lib/chatgpt/ChatGPT /usr/lib/chatgpt/resources/app.asar /usr/lib/chatgpt/resources/webview.asar | cmp -s - "$base/system-version" &&
+   [ -x "$base/chatgpt/ChatGPT" ] && [ -r "$base/chatgpt/resources/webview.asar" ]; then
+    exec "$base/chatgpt/ChatGPT" "$@"
+fi
+exec /usr/bin/chatgpt "$@"

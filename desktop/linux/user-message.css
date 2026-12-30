@@ -1,0 +1,11 @@
+
+/* Graphite Vue: only outgoing messages, excluding other participants and Dot. */
+@media screen {
+  [data-user-message-bubble].bg-user-message:not([class*="otherUserMessage-"]):not([class*="dotMessage-"]) {
+    --color-background-user-message: #42B883 !important;
+    --color-text-user-message: #16181D !important;
+    --user-message-background-luminance: 1 !important;
+    background-color: #42B883 !important;
+    color: #16181D !important;
+  }
+}
