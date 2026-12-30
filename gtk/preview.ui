@@ -1,0 +1,38 @@
+<interface>
+  <object class="GtkBox" id="preview">
+    <property name="orientation">vertical</property>
+    <property name="width-request">520</property>
+    <style><class name="background"/></style>
+    <child>
+      <object class="GtkHeaderBar">
+        <property name="show-title-buttons">false</property>
+        <property name="title-widget">
+          <object class="GtkLabel">
+            <property name="label">Graphite Vue</property>
+            <style><class name="title"/></style>
+          </object>
+        </property>
+      </object>
+    </child>
+    <child>
+      <object class="GtkBox">
+        <property name="margin-start">24</property>
+        <property name="margin-end">24</property>
+        <property name="margin-top">24</property>
+        <property name="margin-bottom">24</property>
+        <property name="orientation">vertical</property>
+        <property name="spacing">16</property>
+        <child><object class="GtkEntry"><property name="focusable">false</property><property name="text">~/Projects/graphite-vue</property><style><class name="monospace"/></style></object></child>
+        <child><object class="GtkProgressBar"><property name="fraction">0.72</property></object></child>
+        <child>
+          <object class="GtkBox">
+            <property name="spacing">10</property>
+            <child><object class="GtkCheckButton"><property name="label">Include subfolders</property><property name="active">true</property><property name="hexpand">true</property></object></child>
+            <child><object class="GtkButton"><property name="label">Cancel</property></object></child>
+            <child><object class="GtkButton"><property name="label">Open</property><style><class name="suggested-action"/></style></object></child>
+          </object>
+        </child>
+      </object>
+    </child>
+  </object>
+</interface>

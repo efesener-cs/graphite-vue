@@ -1,0 +1,102 @@
+/* Keep GTK's native sizing, icons and widget states. */
+@define-color theme_bg_color #16181D;
+@define-color theme_base_color #16181D;
+@define-color theme_fg_color #E6E9EE;
+@define-color theme_text_color #E6E9EE;
+@define-color theme_selected_bg_color #076344;
+@define-color theme_selected_fg_color #E6E9EE;
+@define-color borders #343B46;
+@define-color gv_panel #23272F;
+@define-color gv_hover #303641;
+@define-color gv_dim #B8C0CC;
+@define-color gv_accent #42B883;
+@define-color gv_mint #76D6A8;
+@define-color success_color #76D6A8;
+@define-color warning_color #E7C084;
+@define-color error_color #F38E91;
+
+.background, .view, textview text, list, flowbox, stack, notebook > stack {
+  background-color: @theme_bg_color;
+  color: @theme_fg_color;
+}
+
+headerbar, toolbar, actionbar, .sidebar, .navigation-sidebar,
+.sidebar list, notebook > header, menubar, menu, popover > contents, statusbar {
+  background-image: none;
+  background-color: @gv_panel;
+  color: @theme_fg_color;
+  border-color: @borders;
+}
+
+headerbar .title, notebook tab label, .monospace {
+  font-family: "DejaVu Sans Mono", monospace;
+}
+
+headerbar .subtitle, .dim-label, notebook tab { color: @gv_dim; }
+separator { background-color: @borders; }
+frame, frame > border, scrolledwindow, notebook { border-color: @borders; }
+
+button, entry, spinbutton, combobox button {
+  background-image: none;
+  background-color: @gv_panel;
+  color: @theme_fg_color;
+  border: 1px solid #414954;
+  border-radius: 5px;
+  box-shadow: none;
+  text-shadow: none;
+}
+
+entry, spinbutton { background-color: @theme_base_color; }
+button.flat, headerbar button:not(:hover):not(:checked):not(:active) {
+  background-color: transparent;
+  border-color: transparent;
+}
+
+button:hover, row:hover, menuitem:hover, modelbutton:hover {
+  background-color: @gv_hover;
+  color: @theme_fg_color;
+}
+
+button:active, button:checked, row:selected, .view:selected,
+selection, textview text selection, entry selection {
+  background-color: @theme_selected_bg_color;
+  color: @theme_selected_fg_color;
+}
+
+button.suggested-action, switch:checked, check:checked, radio:checked,
+progressbar progress, scale highlight {
+  background-image: none;
+  background-color: @gv_accent;
+  border-color: @gv_accent;
+  color: @theme_bg_color;
+}
+
+button.suggested-action:hover { background-color: @gv_mint; }
+button.suggested-action:active { background-color: #39A575; }
+button.destructive-action { background-color: @error_color; color: @theme_bg_color; }
+button.destructive-action:hover { background-color: #FFB0B2; }
+button:disabled, entry:disabled { opacity: 0.55; }
+entry:focus, button:focus, spinbutton:focus { border-color: @gv_accent; }
+*:focus { outline-color: @gv_accent; }
+notebook tab:checked {
+  color: @theme_fg_color;
+  background-color: @theme_bg_color;
+  box-shadow: inset 0 2px @gv_accent;
+}
+
+link, button.link { color: @gv_mint; }
+scrollbar slider { background-color: #687381; }
+scrollbar slider:hover { background-color: @gv_dim; }
+tooltip, tooltip.background { background-color: @gv_panel; color: @theme_fg_color; }
+
+progressbar > trough > progress, scale > trough > highlight {
+  background-color: @gv_accent;
+  background-image: none;
+  border-color: @gv_accent;
+}
+
+entry > text > selection, entry > text > selection:focus,
+entry selection:focus, textview text selection:focus {
+  background-color: @theme_selected_bg_color;
+  color: @theme_selected_fg_color;
+}

@@ -1,0 +1,14 @@
+{
+  "name": "graphite-vue",
+  "displayName": "Graphite Vue",
+  "description": "Graphite surfaces and Vue green for the workbench, editor and terminal.",
+  "publisher": "efesener-cs",
+  "version": "1.0.0",
+  "engines": { "vscode": "^1.80.0" },
+  "categories": ["Themes"],
+  "contributes": {
+    "themes": [
+      { "label": "Graphite Vue", "uiTheme": "vs-dark", "path": "./graphite-vue.json" }
+    ]
+  }
+}
